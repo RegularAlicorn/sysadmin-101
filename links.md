@@ -25,6 +25,9 @@ Common resources, useful information, places to learn and look-up documentations
   Infostealer intelligence toolset. Check if a specific asset was compromised in a global malware campaign.
 * (https://www.hudsonrock.com/threat-intelligence-cybercrime-tools)
   
+  Infostealer leak search for domains, emails and usernames, with a free API.
+* (https://investigation.darkradar.com/investigate)
+  
   Check if your emails and passwords are in contained in public data leaks. Also get automatic notifications if accounts of your domain are within a new leak (you need to own the domain for this)
 * (https://support.google.com/chrome/a/answer/187202?hl=en)
   
